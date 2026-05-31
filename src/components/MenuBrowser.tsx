@@ -154,8 +154,9 @@ export default function MenuBrowser({ menu }: Props) {
       </div>
 
       <div
+        key={section}
         ref={containerRef}
-        className="mx-auto max-w-6xl divide-y divide-line px-5 sm:px-8"
+        className="tab-enter mx-auto max-w-6xl divide-y divide-line px-5 sm:px-8"
       >
         {visible.map((cat, idx) => (
           <CategorySection key={cat.id} cat={cat} index={idx} />
