@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# YARD'A — онлайн QR-меню
 
-## Getting Started
+Онлайн-меню кафе-бара YARD'A. Next.js (App Router, TypeScript) + Tailwind CSS v4. Статическая генерация, мобайл-first.
 
-First, run the development server:
+## Запуск
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # http://localhost:3000
+npm run build    # продакшен-сборка (статика)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Структура
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+src/
+  app/            layout.tsx, page.tsx, globals.css (тема бренда)
+  components/     Hero, Logo, MenuBrowser, DishCard, ContactFooter, FloatingActions
+  data/
+    menu.json     блюда по категориям (цены, описания, варианты)
+    config.json   контакты, соцсети, адрес, часы
+  lib/            types.ts, data.ts (загрузка + formatPrice)
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Как менять меню
 
-## Learn More
+Правишь `src/data/menu.json` — пересборка подхватит. Позиция:
 
-To learn more about Next.js, take a look at the following resources:
+```json
+{ "name": "Борщ", "price": 2500, "desc": "необязательно", "featured": true }
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Варианты (порции/размеры) — через `variants`:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```json
+{ "name": "Крылышки", "variants": [{ "label": "6 шт", "price": 2500 }] }
+```
 
-## Deploy on Vercel
+Фото блюда: положи файл в `public/` и добавь `"image": "/имя.jpg"` (поле уже в типе).
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Открытые вопросы (требуют данных заказчика)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Цены `null`** в фаст-фуде: сырные палочки, куриные стрипсы, креветки темпура.
+- **Луковые кольца 12 шт = 4200** — возможно опечатка исходного меню, проверить.
+- **Молочные коктейли** — на исходном меню второй столбец цен неясен (размеры?). Сейчас по одной цене.
+- **Адрес и часы работы** в `config.json` — плейсхолдеры (`TODO`).
+- **Телефон / Instagram / WhatsApp** — взяты с макета меню (`+7 777 123 45 67`), подтвердить реальные.
+
+## Деплой (Vercel)
+
+1. `git` уже инициализирован — запушить в GitHub.
+2. Импорт репозитория на vercel.com → авто-деплой.
+3. Привязать домен.
+
+## Дальше (бэклог)
+
+- Реальные фото блюд.
+- Мультиязычность (рус/каз) — структура JSON под перевод.
+- Админ-панель: БД (Turso/Supabase) + API-роуты + auth (JSON остаётся сидом).
+- QR-код на меню для печати.

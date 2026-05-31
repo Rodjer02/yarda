@@ -1,0 +1,19 @@
+{
+  "name": "YARD'A",
+  "tagline": "Кафе-бар",
+  "slogan": "Вкусно · Уютно · Для вас",
+  "established": 2023,
+  "currency": "₸",
+  "contacts": {
+    "phone": "+7 771 406 87 95",
+    "phoneRaw": "+77714068795",
+    "whatsapp": "77714068795",
+    "instagram": "yarda.cafe.bar",
+    "instagramUrl": "https://instagram.com/yarda.cafe.bar",
+    "address": "Aqbura park, Бурабай",
+    "addressNote": "",
+    "mapUrl": "https://2gis.kz/kokshetau/geo/70000001051329885/70.292400,53.126931",
+    "hours": "Ежедневно 10:00 – 00:00",
+    "hoursNote": "TODO: уточнить часы работы"
+  }
+}

@@ -1,26 +1,202 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-cream: #f6f0e4;
+  --color-cream-deep: #efe6d3;
+  --color-card: #fffdf8;
+  --color-ink: #211e18;
+  --color-muted: #837a68;
+  --color-olive: #2f3d2b;
+  --color-olive-soft: #586b4f;
+  --color-gold: #ad8a4e;
+  --color-gold-soft: #d8c79c;
+  --color-line: #e3d9c4;
+
+  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-manrope), system-ui, sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* атмосфера: медленно дышащие тёплые пятна света + тонкое зерно */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(55rem 55rem at 85% -10%, rgba(173, 138, 78, 0.13), transparent 60%),
+    radial-gradient(45rem 45rem at -10% 110%, rgba(47, 61, 43, 0.1), transparent 60%);
+  animation: bgBreath 16s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+@keyframes bgBreath {
+  from { transform: scale(1) translateY(0); opacity: 0.85; }
+  to   { transform: scale(1.12) translateY(-1.5%); opacity: 1; }
+}
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  opacity: 0.04;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* анимированный золотой текст (логотип, акценты) */
+.gold-shimmer {
+  background: linear-gradient(
+    100deg,
+    var(--color-ink) 0%,
+    var(--color-ink) 38%,
+    var(--color-gold) 50%,
+    var(--color-gold-soft) 56%,
+    var(--color-ink) 68%,
+    var(--color-ink) 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 6s linear infinite;
+}
+@keyframes shimmer {
+  to { background-position: -220% center; }
+}
+
+/* лидер-точки между названием и ценой */
+.leader {
+  flex: 1 1 auto;
+  margin: 0 0.6rem;
+  border-bottom: 1.5px dotted var(--color-gold-soft);
+  transform: translateY(-0.25rem);
+  opacity: 0.7;
+}
+
+/* разделители-орнаменты */
+.divider-leaf {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  color: var(--color-gold);
+}
+.divider-leaf::before,
+.divider-leaf::after {
+  content: "";
+  height: 1px;
+  width: 2.5rem;
+  background: linear-gradient(to right, transparent, var(--color-gold-soft));
+}
+.divider-leaf::after {
+  background: linear-gradient(to left, transparent, var(--color-gold-soft));
+}
+
+/* навигация категорий — спрятать скроллбар */
+.cat-nav::-webkit-scrollbar { display: none; }
+.cat-nav { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* ── HERO: появление на загрузке ── */
+@keyframes heroRise {
+  from { opacity: 0; transform: translateY(26px); filter: blur(6px); }
+  to   { opacity: 1; transform: none; filter: blur(0); }
+}
+.hero-rise {
+  opacity: 0;
+  animation: heroRise 1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* декоративные растительные углы — лёгкое покачивание */
+@keyframes sway {
+  from { transform: rotate(-2.5deg); }
+  to   { transform: rotate(2.5deg); }
+}
+.sway { animation: sway 7s ease-in-out infinite alternate; transform-origin: center; }
+
+/* парящие золотые искры */
+@keyframes floatUp {
+  0%   { transform: translateY(0) scale(1); opacity: 0; }
+  10%  { opacity: 0.9; }
+  90%  { opacity: 0.7; }
+  100% { transform: translateY(-120px) scale(1.4); opacity: 0; }
+}
+.spark {
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  border-radius: 9999px;
+  background: radial-gradient(circle, var(--color-gold-soft), transparent 70%);
+  animation: floatUp 9s ease-in-out infinite;
+}
+
+/* индикатор скролла */
+@keyframes scrollPulse {
+  0%, 100% { opacity: 0.3; transform: scaleY(0.6); }
+  50%      { opacity: 1; transform: scaleY(1); }
+}
+.scroll-line { animation: scrollPulse 2.2s ease-in-out infinite; transform-origin: top; }
+
+/* ── REVEAL секций при скролле ── */
+.reveal .r-fade {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal.is-visible .r-fade { opacity: 1; transform: none; }
+
+/* раскрытие фото */
+.reveal .r-media {
+  opacity: 0;
+  transform: scale(1.08);
+  clip-path: inset(0 0 100% 0 round 1.7rem);
+  transition: opacity 0.9s ease, transform 1s cubic-bezier(0.22, 1, 0.36, 1),
+    clip-path 1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal.is-visible .r-media {
+  opacity: 1;
+  transform: none;
+  clip-path: inset(0 0 0 0 round 1.7rem);
+}
+
+/* поэтапное появление строк меню */
+.reveal .r-item {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal.is-visible .r-item { opacity: 1; transform: none; }
+
+/* hover по строке меню */
+.menu-row {
+  border-radius: 0.6rem;
+  padding: 0.45rem 0.6rem;
+  margin: 0 -0.6rem;
+  transition: background-color 0.35s ease;
+}
+.menu-row:hover {
+  background-color: color-mix(in srgb, var(--color-gold) 9%, transparent);
+}
+.menu-row:hover .menu-name { color: var(--color-gold); }
+.menu-name { transition: color 0.3s ease; }
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-rise, .reveal .r-fade, .reveal .r-media, .reveal .r-item {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+    animation: none !important;
+  }
+  .sway, .spark, .scroll-line, .gold-shimmer, body::before { animation: none; }
 }

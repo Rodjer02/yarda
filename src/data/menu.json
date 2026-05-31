@@ -1,0 +1,844 @@
+{
+  "currency": "₸",
+  "note": "Цены со значением null не читались на исходном меню — уточнить у заказчика (TODO).",
+  "categories": [
+    {
+      "id": "pervye",
+      "name": "Первые блюда",
+      "emoji": "🍲",
+      "items": [
+        {
+          "name": "Борщ",
+          "price": 2500,
+          "image": "/dishes/pervye-0.jpg"
+        },
+        {
+          "name": "Шурпа из говядины",
+          "price": 2700,
+          "image": "/dishes/pervye-1.jpg"
+        },
+        {
+          "name": "Суп лапша с курицей",
+          "price": 2100,
+          "image": "/dishes/pervye-2.jpg"
+        },
+        {
+          "name": "Пельмени с бульоном",
+          "price": 2500,
+          "image": "/dishes/pervye-3.jpg"
+        },
+        {
+          "name": "Рамен с курицей",
+          "price": 2600,
+          "image": "/dishes/pervye-4.jpg"
+        },
+        {
+          "name": "Рамен с говядиной",
+          "price": 2800,
+          "image": "/dishes/pervye-5.jpg"
+        },
+        {
+          "name": "Рамен с креветками",
+          "price": 3500,
+          "image": "/dishes/pervye-6.jpg"
+        },
+        {
+          "name": "Том Ян с морепродуктами",
+          "price": 3500,
+          "image": "/dishes/pervye-7.jpg"
+        }
+      ],
+      "photo": "/menu_photos/pervye.jpg"
+    },
+    {
+      "id": "natsionalnye",
+      "name": "Национальные блюда",
+      "emoji": "🥘",
+      "items": [
+        {
+          "name": "Бешбармак из конины",
+          "price": 4300,
+          "image": "/dishes/natsionalnye-0.jpg"
+        },
+        {
+          "name": "Нарын с казы и сорпа из конины",
+          "price": 4300,
+          "image": "/dishes/natsionalnye-1.jpg"
+        },
+        {
+          "name": "Казан-кебаб из телятины",
+          "price": 4300,
+          "image": "/dishes/natsionalnye-2.jpg"
+        }
+      ],
+      "photo": "/menu_photos/natsionalnye.jpg"
+    },
+    {
+      "id": "goryachie",
+      "name": "Горячие блюда",
+      "emoji": "🍛",
+      "items": [
+        {
+          "name": "Суйру лагман",
+          "price": 2500,
+          "image": "/dishes/goryachie-0.jpg"
+        },
+        {
+          "name": "Мясо по-тайски с рисом",
+          "price": 2600,
+          "image": "/dishes/goryachie-1.jpg"
+        },
+        {
+          "name": "Курица в сливочном соусе с грибами",
+          "price": 2600,
+          "image": "/dishes/goryachie-2.jpg"
+        },
+        {
+          "name": "Гуйру лагман",
+          "price": 2600,
+          "image": "/dishes/goryachie-3.jpg"
+        },
+        {
+          "name": "Цомян лагман",
+          "price": 2700,
+          "image": "/dishes/goryachie-4.jpg"
+        },
+        {
+          "name": "Плов Ташкентский",
+          "price": 2700,
+          "image": "/dishes/goryachie-5.jpg"
+        },
+        {
+          "name": "Манты из телятины",
+          "price": 2700,
+          "image": "/dishes/goryachie-6.jpg"
+        }
+      ],
+      "photo": "/menu_photos/goryachie.jpg"
+    },
+    {
+      "id": "pizza",
+      "name": "Пицца",
+      "emoji": "🍕",
+      "items": [
+        {
+          "name": "Маргарита",
+          "price": 3500,
+          "image": "/dishes/pizza-0.jpg"
+        },
+        {
+          "name": "Пепперони",
+          "price": 4200,
+          "image": "/dishes/pizza-1.jpg"
+        },
+        {
+          "name": "4 сыра",
+          "price": 4500,
+          "image": "/dishes/pizza-2.jpg"
+        },
+        {
+          "name": "Мясная BBQ",
+          "price": 4800,
+          "image": "/dishes/pizza-3.jpg"
+        },
+        {
+          "name": "Курица с грибами",
+          "price": 4500,
+          "image": "/dishes/pizza-4.jpg"
+        },
+        {
+          "name": "Мексиканская острая",
+          "price": 4700,
+          "image": "/dishes/pizza-5.jpg"
+        },
+        {
+          "name": "Фирменная YARD'A",
+          "price": 5200,
+          "featured": true,
+          "image": "/dishes/pizza-6.jpg"
+        }
+      ],
+      "photo": "/menu_photos/pizza.jpg"
+    },
+    {
+      "id": "fastfood",
+      "name": "Фаст-фуд",
+      "emoji": "🍔",
+      "items": [
+        {
+          "name": "Крылышки в панировке",
+          "variants": [
+            {
+              "label": "6 шт",
+              "price": 2500
+            },
+            {
+              "label": "12 шт",
+              "price": 4000
+            },
+            {
+              "label": "25 шт",
+              "price": 7000
+            },
+            {
+              "label": "30 шт",
+              "price": 12000
+            }
+          ],
+          "image": "/dishes/fastfood-0.jpg"
+        },
+        {
+          "name": "Крылышки в кисло-сладком соусе",
+          "variants": [
+            {
+              "label": "6 шт",
+              "price": 2000
+            },
+            {
+              "label": "12 шт",
+              "price": 3000
+            }
+          ],
+          "image": "/dishes/fastfood-1.jpg"
+        },
+        {
+          "name": "Хачапури",
+          "price": 3500,
+          "image": "/dishes/fastfood-2.jpg"
+        },
+        {
+          "name": "Донер куриный",
+          "price": 2300,
+          "image": "/dishes/fastfood-3.jpg"
+        },
+        {
+          "name": "Донер говяжий",
+          "price": 2700,
+          "image": "/dishes/fastfood-4.jpg"
+        },
+        {
+          "name": "Донер XL",
+          "price": 3500,
+          "image": "/dishes/fastfood-5.jpg"
+        },
+        {
+          "name": "Бургер куриный с сыром",
+          "price": 2300,
+          "image": "/dishes/fastfood-6.jpg"
+        },
+        {
+          "name": "Бургер говяжий с сыром",
+          "price": 2500,
+          "image": "/dishes/fastfood-7.jpg"
+        },
+        {
+          "name": "Фирменный бургер YARD'A",
+          "price": 2900,
+          "featured": true,
+          "image": "/dishes/fastfood-8.jpg"
+        },
+        {
+          "name": "Фрэн дог",
+          "price": 1600,
+          "image": "/dishes/fastfood-9.jpg"
+        },
+        {
+          "name": "Хот-дог детский с жареным луком",
+          "price": 1500,
+          "image": "/dishes/fastfood-10.jpg"
+        },
+        {
+          "name": "Баурсаки с сыром",
+          "price": 2000,
+          "image": "/dishes/fastfood-11.jpg"
+        },
+        {
+          "name": "Фри",
+          "price": 1100,
+          "image": "/dishes/fastfood-12.jpg"
+        },
+        {
+          "name": "Картофельные дольки",
+          "price": 1200,
+          "image": "/dishes/fastfood-13.jpg"
+        },
+        {
+          "name": "Наггетсы",
+          "variants": [
+            {
+              "label": "6 шт",
+              "price": 1700
+            },
+            {
+              "label": "12 шт",
+              "price": 2500
+            }
+          ],
+          "image": "/dishes/fastfood-14.jpg"
+        },
+        {
+          "name": "Луковые кольца",
+          "variants": [
+            {
+              "label": "6 шт",
+              "price": 1500
+            },
+            {
+              "label": "12 шт",
+              "price": 4200
+            }
+          ],
+          "image": "/dishes/fastfood-15.jpg"
+        },
+        {
+          "name": "Сырные палочки",
+          "price": null,
+          "image": "/dishes/fastfood-16.jpg"
+        },
+        {
+          "name": "Куриные стрипсы",
+          "price": null,
+          "image": "/dishes/fastfood-17.jpg"
+        },
+        {
+          "name": "Креветки темпура",
+          "price": null,
+          "image": "/dishes/fastfood-18.jpg"
+        }
+      ],
+      "photo": "/menu_photos/fastfood.jpg"
+    },
+    {
+      "id": "salaty",
+      "name": "Салаты",
+      "emoji": "🥗",
+      "items": [
+        {
+          "name": "Аньчук",
+          "price": 1500,
+          "image": "/dishes/salaty-0.jpg"
+        },
+        {
+          "name": "Свежий",
+          "price": 1400,
+          "image": "/dishes/salaty-1.jpg"
+        },
+        {
+          "name": "Цезарь с курицей",
+          "price": 2500,
+          "image": "/dishes/salaty-2.jpg"
+        },
+        {
+          "name": "Цезарь с креветками",
+          "price": 2700,
+          "image": "/dishes/salaty-3.jpg"
+        },
+        {
+          "name": "Греческий",
+          "price": 2400,
+          "image": "/dishes/salaty-4.jpg"
+        },
+        {
+          "name": "Тёплый салат с телятиной",
+          "price": 3200,
+          "image": "/dishes/salaty-5.jpg"
+        }
+      ],
+      "photo": "/menu_photos/salaty.jpg"
+    },
+    {
+      "id": "shashlyki",
+      "name": "Шашлыки",
+      "emoji": "🍢",
+      "items": [
+        {
+          "name": "Курица",
+          "price": 2300,
+          "image": "/dishes/shashlyki-0.jpg"
+        },
+        {
+          "name": "Куриное филе",
+          "price": 2800,
+          "image": "/dishes/shashlyki-1.jpg"
+        },
+        {
+          "name": "Утка",
+          "price": 2600,
+          "image": "/dishes/shashlyki-2.jpg"
+        },
+        {
+          "name": "Люля-кебаб",
+          "price": 2600,
+          "image": "/dishes/shashlyki-3.jpg"
+        },
+        {
+          "name": "Говядина",
+          "price": 2900,
+          "image": "/dishes/shashlyki-4.jpg"
+        },
+        {
+          "name": "Баранина",
+          "price": 3400,
+          "image": "/dishes/shashlyki-5.jpg"
+        },
+        {
+          "name": "Антрекот",
+          "price": 4000,
+          "image": "/dishes/shashlyki-6.jpg"
+        },
+        {
+          "name": "Шампиньоны",
+          "price": 2300,
+          "image": "/dishes/shashlyki-7.jpg"
+        }
+      ],
+      "photo": "/menu_photos/shashlyki.jpg"
+    },
+    {
+      "id": "k-pivu",
+      "name": "Закуски к пиву",
+      "emoji": "🍺",
+      "items": [
+        {
+          "name": "Чипсы Lay's",
+          "price": 1990,
+          "image": "/dishes/k-pivu-0.jpg"
+        },
+        {
+          "name": "Арахис",
+          "price": 1290,
+          "image": "/dishes/k-pivu-1.jpg"
+        },
+        {
+          "name": "Чечил",
+          "price": 1490,
+          "image": "/dishes/k-pivu-2.jpg"
+        },
+        {
+          "name": "Фисташки",
+          "price": 1490,
+          "image": "/dishes/k-pivu-3.jpg"
+        },
+        {
+          "name": "Креветки 200 гр",
+          "price": 4990,
+          "image": "/dishes/k-pivu-4.jpg"
+        },
+        {
+          "name": "Сет к пиву",
+          "desc": "Чипсы, арахис, чечил, фисташки",
+          "price": 4990,
+          "featured": true,
+          "image": "/dishes/k-pivu-5.jpg"
+        }
+      ],
+      "photo": "/menu_photos/k-pivu.jpg"
+    },
+    {
+      "id": "deserty",
+      "name": "Десерты",
+      "emoji": "🍰",
+      "items": [
+        {
+          "name": "Чизкейк",
+          "price": 2200,
+          "image": "/dishes/deserty-0.jpg"
+        },
+        {
+          "name": "Медовик",
+          "price": 1900,
+          "image": "/dishes/deserty-1.jpg"
+        },
+        {
+          "name": "Тирамису",
+          "price": 2400,
+          "image": "/dishes/deserty-2.jpg"
+        },
+        {
+          "name": "Брауни с мороженым",
+          "price": 2600,
+          "image": "/dishes/deserty-3.jpg"
+        },
+        {
+          "name": "Сникерс кейк",
+          "price": 2500,
+          "image": "/dishes/deserty-4.jpg"
+        },
+        {
+          "name": "Мороженое",
+          "price": 1200,
+          "image": "/dishes/deserty-5.jpg"
+        },
+        {
+          "name": "Фруктовая тарелка",
+          "price": 4500,
+          "image": "/dishes/deserty-6.jpg"
+        }
+      ],
+      "photo": "/menu_photos/deserty.jpg"
+    },
+    {
+      "id": "combo",
+      "name": "Combo / Сеты",
+      "emoji": "⭐",
+      "items": [
+        {
+          "name": "Doner Combo",
+          "desc": "Донер + фри + кола",
+          "price": 3900,
+          "image": "/dishes/combo-0.jpg"
+        },
+        {
+          "name": "Burger Combo",
+          "desc": "Бургер + наггетсы + кола",
+          "price": 4900,
+          "image": "/dishes/combo-1.jpg"
+        },
+        {
+          "name": "Pizza Combo",
+          "desc": "Пицца + 2 колы",
+          "price": 6200,
+          "image": "/dishes/combo-2.jpg"
+        },
+        {
+          "name": "Beer Set",
+          "desc": "Чипсы, арахис, чечил, фисташки",
+          "price": 4990,
+          "image": "/dishes/combo-3.jpg"
+        },
+        {
+          "name": "Beer Set XL",
+          "desc": "Крылышки, фри, закуски к пиву",
+          "price": 8990,
+          "image": "/dishes/combo-4.jpg"
+        },
+        {
+          "name": "Family Set",
+          "desc": "Пицца, крылышки, фри, лимонад",
+          "price": 11990,
+          "featured": true,
+          "image": "/dishes/combo-5.jpg"
+        }
+      ],
+      "photo": "/menu_photos/combo.jpg"
+    },
+    {
+      "id": "napitki",
+      "name": "Напитки",
+      "emoji": "🍹",
+      "items": [
+        {
+          "name": "Лимонады",
+          "desc": "Мохито, гренадин, киви, лайм, манго, маракуйя, ананас, бузина, клубника, малина, апельсин",
+          "variants": [
+            {
+              "label": "0,5 л",
+              "price": 1590
+            },
+            {
+              "label": "1 л",
+              "price": 2990
+            }
+          ],
+          "image": "/dishes/napitki-0.jpg"
+        },
+        {
+          "name": "Фирменный лимонад YARD'A",
+          "price": 3490,
+          "featured": true,
+          "image": "/dishes/napitki-1.jpg"
+        },
+        {
+          "name": "Молочный коктейль ванильный",
+          "desc": "500 мл",
+          "price": 1890,
+          "image": "/dishes/napitki-2.jpg"
+        },
+        {
+          "name": "Молочный коктейль шоколадный",
+          "desc": "500 мл",
+          "price": 1890,
+          "image": "/dishes/napitki-3.jpg"
+        },
+        {
+          "name": "Молочный коктейль клубничный",
+          "desc": "500 мл",
+          "price": 2290,
+          "image": "/dishes/napitki-4.jpg"
+        },
+        {
+          "name": "Молочный коктейль манго",
+          "desc": "500 мл",
+          "price": 2290,
+          "image": "/dishes/napitki-5.jpg"
+        }
+      ],
+      "photo": "/menu_photos/napitki.jpg"
+    },
+    {
+      "id": "chay",
+      "name": "Чай",
+      "emoji": "🍵",
+      "items": [
+        {
+          "name": "Чай чёрный",
+          "desc": "350 мл",
+          "price": 490,
+          "image": "/dishes/chay-0.jpg"
+        },
+        {
+          "name": "Чай зелёный",
+          "desc": "350 мл",
+          "price": 490,
+          "image": "/dishes/chay-1.jpg"
+        },
+        {
+          "name": "Чай ягодный",
+          "desc": "350 мл",
+          "price": 690,
+          "image": "/dishes/chay-2.jpg"
+        },
+        {
+          "name": "Чайник чая ташкентский",
+          "price": 1290,
+          "image": "/dishes/chay-3.jpg"
+        },
+        {
+          "name": "Чайник чая марокканский",
+          "price": 1290,
+          "image": "/dishes/chay-4.jpg"
+        },
+        {
+          "name": "Чайник чая молочный",
+          "price": 1490,
+          "image": "/dishes/chay-5.jpg"
+        }
+      ],
+      "photo": "/menu_photos/chay.jpg"
+    },
+    {
+      "id": "kofe",
+      "name": "Кофе",
+      "emoji": "☕",
+      "items": [
+        {
+          "name": "Американо",
+          "desc": "350 мл",
+          "price": 890,
+          "image": "/dishes/kofe-0.jpg"
+        },
+        {
+          "name": "Капучино",
+          "desc": "350 мл",
+          "price": 1490,
+          "image": "/dishes/kofe-1.jpg"
+        },
+        {
+          "name": "Латте",
+          "desc": "350 мл",
+          "price": 1490,
+          "image": "/dishes/kofe-2.jpg"
+        },
+        {
+          "name": "Маккиато",
+          "desc": "350 мл",
+          "price": 1490,
+          "image": "/dishes/kofe-3.jpg"
+        },
+        {
+          "name": "Какао",
+          "desc": "350 мл",
+          "price": 1490,
+          "image": "/dishes/kofe-4.jpg"
+        },
+        {
+          "name": "Раф",
+          "desc": "350 мл",
+          "price": 1790,
+          "image": "/dishes/kofe-5.jpg"
+        },
+        {
+          "name": "Айс латте",
+          "desc": "350 мл",
+          "price": 1790,
+          "image": "/dishes/kofe-6.jpg"
+        },
+        {
+          "name": "Айс капучино",
+          "desc": "350 мл",
+          "price": 1790,
+          "image": "/dishes/kofe-7.jpg"
+        },
+        {
+          "name": "Айс американо",
+          "desc": "350 мл",
+          "price": 1790,
+          "image": "/dishes/kofe-8.jpg"
+        },
+        {
+          "name": "Айс раф",
+          "desc": "350 мл",
+          "price": 1990,
+          "image": "/dishes/kofe-9.jpg"
+        },
+        {
+          "name": "Айс глясе",
+          "desc": "350 мл",
+          "price": 1990,
+          "image": "/dishes/kofe-10.jpg"
+        },
+        {
+          "name": "Бамбл кофе",
+          "desc": "350 мл",
+          "price": 1990,
+          "image": "/dishes/kofe-11.jpg"
+        },
+        {
+          "name": "Сироп для кофе",
+          "desc": "Карамель, солёная карамель, шоколад, лесной орех",
+          "price": 250,
+          "image": "/dishes/kofe-12.jpg"
+        }
+      ],
+      "photo": "/menu_photos/kofe.jpg"
+    },
+    {
+      "id": "kokteyli",
+      "name": "Алкогольные коктейли",
+      "emoji": "🍸",
+      "items": [
+        {
+          "name": "Mojito",
+          "desc": "500 мл",
+          "price": 4390,
+          "image": "/dishes/kokteyli-0.jpg"
+        },
+        {
+          "name": "Strawberry Mojito",
+          "desc": "500 мл",
+          "price": 4590,
+          "image": "/dishes/kokteyli-1.jpg"
+        },
+        {
+          "name": "Pina Colada",
+          "desc": "250 мл",
+          "price": 4490,
+          "image": "/dishes/kokteyli-2.jpg"
+        },
+        {
+          "name": "Sex on the Beach",
+          "desc": "250 мл",
+          "price": 3990,
+          "image": "/dishes/kokteyli-3.jpg"
+        },
+        {
+          "name": "Tequila Sunrise",
+          "desc": "250 мл",
+          "price": 3990,
+          "image": "/dishes/kokteyli-4.jpg"
+        },
+        {
+          "name": "Cuba Libre",
+          "desc": "250 мл",
+          "price": 3490,
+          "image": "/dishes/kokteyli-5.jpg"
+        },
+        {
+          "name": "Rom Pineapple",
+          "desc": "250 мл",
+          "price": 3490,
+          "image": "/dishes/kokteyli-6.jpg"
+        },
+        {
+          "name": "Whiskey Cola",
+          "desc": "250 мл",
+          "price": 3990,
+          "image": "/dishes/kokteyli-7.jpg"
+        },
+        {
+          "name": "Daiquiri",
+          "desc": "250 мл",
+          "price": 4290,
+          "image": "/dishes/kokteyli-8.jpg"
+        },
+        {
+          "name": "Aperol Spritz",
+          "price": 4990,
+          "image": "/dishes/kokteyli-9.jpg"
+        },
+        {
+          "name": "Blue Lagoon",
+          "price": 4290,
+          "image": "/dishes/kokteyli-10.jpg"
+        },
+        {
+          "name": "Gin Tonic",
+          "price": 3990,
+          "image": "/dishes/kokteyli-11.jpg"
+        },
+        {
+          "name": "Long Island",
+          "price": 5490,
+          "image": "/dishes/kokteyli-12.jpg"
+        },
+        {
+          "name": "Фирменный коктейль YARD'A",
+          "price": 5990,
+          "featured": true,
+          "image": "/dishes/kokteyli-13.jpg"
+        },
+        {
+          "name": "Tequila",
+          "desc": "50 мл",
+          "price": 1990,
+          "image": "/dishes/kokteyli-14.jpg"
+        },
+        {
+          "name": "Whiskey",
+          "desc": "50 мл",
+          "price": 2990,
+          "image": "/dishes/kokteyli-15.jpg"
+        },
+        {
+          "name": "Шоты в ассортименте",
+          "desc": "6 шт",
+          "price": 5990,
+          "image": "/dishes/kokteyli-16.jpg"
+        }
+      ],
+      "photo": "/menu_photos/kokteyli.jpg"
+    },
+    {
+      "id": "bezalk",
+      "name": "Безалкогольное",
+      "emoji": "🥤",
+      "items": [
+        {
+          "name": "Минеральная вода",
+          "desc": "0,5 л",
+          "price": 490,
+          "image": "/dishes/bezalk-0.jpg"
+        },
+        {
+          "name": "Сок в ассортименте",
+          "desc": "1 л",
+          "price": 1190,
+          "image": "/dishes/bezalk-1.jpg"
+        },
+        {
+          "name": "Coca-Cola / Fanta / Sprite",
+          "desc": "0,5 л",
+          "price": 690,
+          "image": "/dishes/bezalk-2.jpg"
+        },
+        {
+          "name": "Red Bull",
+          "desc": "0,25 л",
+          "price": 1090,
+          "image": "/dishes/bezalk-3.jpg"
+        }
+      ],
+      "photo": "/menu_photos/bezalk.jpg"
+    }
+  ]
+}
