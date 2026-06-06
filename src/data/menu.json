@@ -181,7 +181,7 @@
               "price": 7000
             },
             {
-              "label": "30 шт",
+              "label": "50 шт",
               "price": 12000
             }
           ],
@@ -233,7 +233,7 @@
         },
         {
           "name": "Фирменный бургер YARD'A",
-          "price": 2900,
+          "price": 3900,
           "featured": true,
           "image": "/dishes/fastfood-8.jpg"
         },
@@ -285,7 +285,7 @@
             },
             {
               "label": "12 шт",
-              "price": 4200
+              "price": 2200
             }
           ],
           "image": "/dishes/fastfood-15.jpg"
@@ -301,7 +301,7 @@
           "image": "/dishes/fastfood-17.jpg"
         },
         {
-          "name": "Креветки темпура",
+          "name": "Креветки жареные",
           "price": null,
           "image": "/dishes/fastfood-18.jpg"
         }
@@ -490,7 +490,7 @@
         },
         {
           "name": "Burger Combo",
-          "desc": "Бургер + наггетсы + кола",
+          "desc": "Бургер + фри + кола",
           "price": 4900,
           "image": "/dishes/combo-1.jpg"
         },
