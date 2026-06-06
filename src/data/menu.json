@@ -528,17 +528,58 @@
       "emoji": "🍹",
       "items": [
         {
-          "name": "Лимонады",
-          "desc": "Мохито, гренадин, киви, лайм, манго, маракуйя, ананас, бузина, клубника, малина, апельсин",
+          "name": "Ананас-Малина",
           "variants": [
-            {
-              "label": "0,5 л",
-              "price": 1590
-            },
-            {
-              "label": "1 л",
-              "price": 2990
-            }
+            { "label": "0,5 л", "price": 1590 },
+            { "label": "1 л", "price": 2990 }
+          ],
+          "image": "/dishes/napitki-0.jpg"
+        },
+        {
+          "name": "Арбуз-Лимон",
+          "variants": [
+            { "label": "0,5 л", "price": 1590 },
+            { "label": "1 л", "price": 2990 }
+          ],
+          "image": "/dishes/napitki-0.jpg"
+        },
+        {
+          "name": "Киви-Маракуйя",
+          "variants": [
+            { "label": "0,5 л", "price": 1590 },
+            { "label": "1 л", "price": 2990 }
+          ],
+          "image": "/dishes/napitki-0.jpg"
+        },
+        {
+          "name": "Манго-Маракуйя",
+          "variants": [
+            { "label": "0,5 л", "price": 1590 },
+            { "label": "1 л", "price": 2990 }
+          ],
+          "image": "/dishes/napitki-0.jpg"
+        },
+        {
+          "name": "Синий-Изумруд",
+          "variants": [
+            { "label": "0,5 л", "price": 1590 },
+            { "label": "1 л", "price": 2990 }
+          ],
+          "image": "/dishes/napitki-0.jpg"
+        },
+        {
+          "name": "Цитрус",
+          "variants": [
+            { "label": "0,5 л", "price": 1590 },
+            { "label": "1 л", "price": 2990 }
+          ],
+          "image": "/dishes/napitki-0.jpg"
+        },
+        {
+          "name": "Ягодный",
+          "variants": [
+            { "label": "0,5 л", "price": 1590 },
+            { "label": "1 л", "price": 2990 }
           ],
           "image": "/dishes/napitki-0.jpg"
         },
@@ -797,6 +838,12 @@
           "name": "Whiskey",
           "desc": "50 мл",
           "price": 2990,
+          "image": "/dishes/kokteyli-15.jpg"
+        },
+        {
+          "name": "Водка Кызылжар",
+          "desc": "50 мл",
+          "price": 1990,
           "image": "/dishes/kokteyli-15.jpg"
         },
         {
